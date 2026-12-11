@@ -1,1 +1,2 @@
 *.pyi linguist-generated=true
+test_*.py linguist-generated=true
