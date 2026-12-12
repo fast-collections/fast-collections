@@ -1,2 +1,2 @@
 *.pyi linguist-detectable=false
-test_*.py linguist-detectable=false
+tests/** linguist-detectable=false
