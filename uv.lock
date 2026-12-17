@@ -340,7 +340,7 @@ dev = [
     { name = "mypy", specifier = ">=2.4.1" },
     { name = "pytest", specifier = ">=9.2.0" },
     { name = "ruff", specifier = ">=0.17.6" },
-    { name = "wemake-python-styleguide", specifier = ">=1.9.0" },
+    { name = "wemake-python-styleguide", specifier = ">=1.9.1" },
 ]
 docs = [
     { name = "mkdocs", specifier = ">=1.6.1" },
@@ -1366,7 +1366,7 @@ wheels = [
 
 [[package]]
 name = "wemake-python-styleguide"
-version = "1.9.0"
+version = "1.9.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "attrs" },
@@ -1374,7 +1374,7 @@ dependencies = [
     { name = "pygments" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c6/1f/dba20c04b9cd0312452e8fe3c71cfa94a04c7b3d7031265593c59d192e9b/wemake_python_styleguide-1.9.0.tar.gz", hash = "sha256:42d474e9d248f12f28f39b64ec37173e98010626ef2a13ef7f66236550c2f82e", size = 167046, upload-time = "2026-11-18T11:31:40.667Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/28/e1/73b4a4a8f28fa4800e75010f7bea1aea2beb2583e145642269a9238e177e/wemake_python_styleguide-1.9.1.tar.gz", hash = "sha256:570cc75d235aef7380a0bc3c7dc9e91204626e8a6fba4f3258e839fe55c5b294", size = 167305, upload-time = "2026-12-14T10:44:17.4Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/63/9c/ea1e0002d30eca46123e6088185943904ce1ffa9ddc5a8eaff607225374c/wemake_python_styleguide-1.9.0-py3-none-any.whl", hash = "sha256:39a252ca693897dc014338d6afd4004dd73985e42399a00c719e48b07631ba57", size = 232808, upload-time = "2026-11-18T11:31:41.965Z" },
+    { url = "https://files.pythonhosted.org/packages/69/86/6ba170f6ddcbe070f2defb15d20400ff0b7681e39670a67e26c2de754a62/wemake_python_styleguide-1.9.1-py3-none-any.whl", hash = "sha256:ced307f6f466bf4d4c83f023c4745ff590a571a000e642ce18102ab91fe5b1b2", size = 233305, upload-time = "2026-12-14T10:44:18.488Z" },
 ]
