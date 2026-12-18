@@ -25,7 +25,7 @@ classifiers = [
 [dependency-groups]
 bench = [
     "pytest-benchmark>=5.3.1",
-    "pytest-codspeed>=5.0.4",
+    "pytest-codspeed>=5.1.0",
 ]
 dev = [
     "maturin>=1.16.0",
