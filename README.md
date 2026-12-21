@@ -33,19 +33,4 @@ Just import and use them with confidence.
 
 ## Quickstart
 
-```bash
-pip install fast-collections
-```
-
-```python
-from fast_collections import Trie
-
-t = Trie()
-t.insert("hello")
-t.insert("world")
-
-assert "hello" in t
-assert t.starts_with("he")
-```
-
 See the [full documentation](https://fast-collections.github.io/fast-collections-docs/) for all available data structures, algorithms, and their APIs.
