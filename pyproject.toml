@@ -28,7 +28,7 @@ bench = [
     "pytest-codspeed>=5.1.0",
 ]
 dev = [
-    "maturin>=1.16.0",
+    "maturin>=1.17.1",
     "mypy>=2.5.0",
     "pytest>=9.2.0",
     "ruff>=0.17.8",
@@ -41,7 +41,7 @@ docs = [
 ]
 
 [build-system]
-requires = ["maturin>=1.16.0"]
+requires = ["maturin>=1.17.1"]
 build-backend = "maturin"
 
 [tool.maturin]
